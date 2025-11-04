@@ -266,9 +266,9 @@ print(tabla_ALG_ANM)
 chi_test_ALG_ANM <- chisq.test(tabla_ALG_ANM)
 print(chi_test_ALG_ANM)
 
- cat("→ p-value < 0.05: Se rechaza la hipótesis nula de independencia.\n")
-  cat("→ Existe evidencia estadística de DEPENDENCIA entre las calificaciones de ALG y ANM.\n")
-  cat("→ Las calificaciones en ALG y ANM están relacionadas.\n")
+ cat("p-value < 0.05: Se rechaza la hipótesis nula de independencia.\n")
+  cat("Existe evidencia estadística de DEPENDENCIA entre las calificaciones de ALG y ANM.\n")
+  cat("Las calificaciones en ALG y ANM están relacionadas.\n")
   
 tabla_ALG_Sex <- table(Datos$ALG.cat, Datos$Sex)
 print(tabla_ALG_Sex)
@@ -276,9 +276,9 @@ print(tabla_ALG_Sex)
 chi_test_ALG_sex <- chisq.test(tabla_ALG_Sex)
 print(chi_test_ALG_sex)
 
-cat("→ p-value ≥ 0.05: No se puede rechazar la hipótesis nula de independencia.\n")
-  cat("→ NO existe evidencia estadística de dependencia entre ALG y Sex.\n")
-  cat("→ Las calificaciones en ALG parecen ser independientes del sexo.\n")
+cat("p-value ≥ 0.05: No se puede rechazar la hipótesis nula de independencia.\n")
+  cat("NO existe evidencia estadística de dependencia entre ALG y Sex.\n")
+  cat("Las calificaciones en ALG parecen ser independientes del sexo.\n")
 ```
 
 
